@@ -69,5 +69,13 @@ keybind = cmd+v=paste_from_clipboard
 # Selection
 keybind = cmd+a=text:\x01
 
+# Keyboard
+# Pin option-as-alt off. Ghostty 1.2+ auto-detects it as TRUE on US
+# keyboard layouts when unset, so Option+S sends alt+s instead of ß:
+# the character never reaches the shell, and Alfred snippet triggers
+# like ßdd then eat the space before the pasted text (Alfred
+# backspaces over its 3-char trigger but only 2 chars landed).
+macos-option-as-alt = false
+
 # Special keys
 keybind = shift+enter=text:\x1b\r
