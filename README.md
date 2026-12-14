@@ -2,6 +2,8 @@
 
 aldo's [ghostty](https://ghostty.org) terminal config.
 
+runs from a locally patched build: see [aldosch/ghostty-patches](https://github.com/aldosch/ghostty-patches).
+
 ![example screenshot](/screenshot.png)
 
 ## what's here
